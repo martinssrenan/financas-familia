@@ -53,8 +53,6 @@ body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--text);min
 .hbtn-ghost:hover{border-color:var(--acc);color:var(--acc)}
 .hbtn-acc{background:var(--acc);color:#fff;font-weight:600}
 .hbtn-acc:hover{background:var(--acc2)}
-.hbtn-viva{background:var(--viva-dim);border:1px solid var(--viva);color:var(--viva);font-weight:600}
-.hbtn-viva:hover{background:rgba(232,160,69,.2)}
 
 /* TABS */
 .tabs{position:fixed;bottom:0;left:0;right:0;background:var(--tabs-bg);backdrop-filter:blur(20px);border-top:1px solid var(--border);display:flex;z-index:100;height:62px}
@@ -134,18 +132,11 @@ body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--text);min
 .b-viva{background:var(--viva-dim);color:var(--viva)}
 
 /* FILTERS */
-.filter-row{display:flex;gap:5px;overflow-x:auto;padding:2px 0 10px;scrollbar-width:none;flex-wrap:nowrap}
-.filter-row::-webkit-scrollbar{display:none}
-.fbtn{border:1px solid var(--border);background:var(--s2);border-radius:20px;padding:5px 11px;font-size:11px;font-family:'DM Sans',sans-serif;cursor:pointer;white-space:nowrap;color:var(--muted);transition:all .12s}
-.fbtn.active{background:var(--acc-dim);color:var(--acc);border-color:var(--acc)}
-.filter-section{margin-bottom:10px}
-.filter-group-label{font-size:10px;color:var(--subtle);text-transform:uppercase;letter-spacing:.6px;margin-bottom:5px}
 .filter-chips{display:flex;gap:5px;flex-wrap:wrap}
 .date-range-row{display:flex;align-items:center;gap:7px;margin-top:9px;flex-wrap:wrap}
 .period-pop .date-range-row{flex-wrap:nowrap;margin-top:0}
 .period-pop .date-range-row input[type="date"]{flex:1 1 0;min-width:0;padding:7px 6px;font-size:11px}
 .period-pop .date-range-lbl{flex:0 0 auto}
-.period-bar{background:var(--s1);border:1px solid var(--border2);border-radius:var(--r2);padding:11px 12px;margin-bottom:8px}
 .period-pop-wrap{position:relative}
 #periodBtn.period-active{border-color:var(--acc);color:var(--acc)}
 .period-pop{display:none;position:absolute;top:calc(100% + 6px);right:0;z-index:300;width:340px;max-width:92vw;background:var(--s1);border:1px solid var(--border2);border-radius:var(--r2);box-shadow:0 10px 40px var(--shadow);padding:13px}
@@ -158,10 +149,6 @@ body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--text);min
 .filter-selects .fsel label{font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.4px}
 .filter-selects .select-wrap{width:100%}
 .filter-selects select{width:100%;background:var(--s2);border:1px solid var(--border2);color:var(--text);border-radius:var(--r);padding:8px 26px 8px 10px;font-size:12px;font-family:'DM Sans',sans-serif;outline:none;appearance:none;-webkit-appearance:none}
-.period-bar-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:9px;gap:8px}
-.period-bar-title{display:flex;align-items:center;gap:6px;font-size:12px;font-weight:600;color:var(--text)}
-.period-bar-active{font-size:11px;color:var(--acc);font-weight:500;text-align:right}
-.period-bar .date-range-row{margin-top:0}
 .date-range-lbl{font-size:11px;color:var(--muted)}
 .date-range-row input[type="date"]{border:1px solid var(--border2);background:var(--s2);color:var(--text);border-radius:6px;padding:5px 8px;font-size:12px;font-family:'DM Sans',sans-serif;outline:none;color-scheme:dark}
 [data-theme="light"] .date-range-row input[type="date"]{color-scheme:light}
@@ -460,14 +447,7 @@ body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--text);min
 .transfer-badge{font-size:9px;padding:1px 5px;border-radius:4px;background:var(--blue-dim);color:var(--blue-text)}
 
 /* NAV MENU OVERLAY */
-.nav-menu-bg{display:none;position:fixed;inset:0;z-index:300;background:var(--nav-overlay);backdrop-filter:blur(3px)}
-.nav-menu-bg.open{display:flex;align-items:flex-start;justify-content:flex-start}
-.nav-menu{background:var(--s1);border-right:1px solid var(--border2);width:75vw;max-width:280px;height:100%;padding:0;display:flex;flex-direction:column;animation:slideInLeft .2s ease}
 @keyframes slideInLeft{from{transform:translateX(-100%)}to{transform:translateX(0)}}
-.nav-menu-header{padding:20px 16px 14px;border-bottom:1px solid var(--border);background:var(--s2)}
-.nav-menu-title{font-family:'Syne',sans-serif;font-size:17px;font-weight:700;color:var(--text)}
-.nav-menu-sub{font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.8px;margin-top:2px}
-.nav-menu-body{flex:1;overflow-y:auto;padding:8px 0}
 .nav-item{display:flex;align-items:center;gap:12px;padding:13px 16px;cursor:pointer;transition:background .12s;border:none;background:none;width:100%;text-align:left;font-family:'DM Sans',sans-serif;color:var(--text)}
 .nav-item:hover{background:var(--s2)}
 .nav-item.active{background:var(--acc-dim);color:var(--acc)}
@@ -475,13 +455,8 @@ body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--text);min
 .nav-item-label{font-size:14px;font-weight:500}
 .nav-item-sub{font-size:11px;color:var(--muted);margin-top:1px}
 .nav-divider{height:1px;background:var(--border);margin:6px 0}
-.nav-menu-close{position:absolute;top:12px;right:12px;background:none;border:none;color:var(--muted);cursor:pointer;font-size:20px;line-height:1;padding:4px}
 
 /* ACCOUNT BALANCE */
-.acc-balance-row{display:flex;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid var(--border);font-size:12px}
-.acc-balance-row:last-child{border-bottom:none}
-.acc-bal-name{flex:1;color:var(--text)}
-.acc-bal-val{font-family:'Syne',sans-serif;font-size:12px;font-weight:700}
 .empty{padding:36px 16px;color:var(--muted);font-size:13px;text-align:center}
 .empty-icon{font-size:28px;margin-bottom:8px;opacity:.4;display:block}
 
@@ -563,8 +538,6 @@ body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--text);min
 .goal-tx-name{flex:1;color:var(--text);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .goal-tx-date{color:var(--muted);white-space:nowrap}
 .goal-tx-val{font-family:'Syne',sans-serif;font-weight:700;color:var(--blue);white-space:nowrap}
-.goal-expand-btn{background:none;border:1px solid var(--border);border-radius:var(--r);padding:5px 10px;font-size:11px;color:var(--muted);cursor:pointer;font-family:'DM Sans',sans-serif;transition:all .1s;margin-top:8px;width:100%}
-.goal-expand-btn:hover{border-color:var(--blue);color:var(--blue)}
 
 /* CAT EDIT INLINE */
 .cat-edit-row{display:flex;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid var(--border)}
@@ -1036,7 +1009,6 @@ body{font-size:14px;line-height:1.45;transition:background .2s,color .2s}
 .tabs{border-top:1px solid var(--hairline)}
 
 /* nav menu - subtle */
-.nav-menu-header{background:transparent;border-bottom:1px solid var(--hairline)}
 .nav-divider{background:var(--hairline)}
 
 /* Misc utility classes used inline */
@@ -1077,7 +1049,6 @@ body{font-size:14px;line-height:1.45;transition:background .2s,color .2s}
 #viewTx > .tx-sum-bar:empty{display:none}
 
 /* THEME PICKER */
-.theme-picker{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .advisor-card{background:linear-gradient(135deg,var(--acc-dim),var(--s1));border:1px solid var(--border2);border-radius:var(--r2);padding:14px 15px;margin-bottom:14px}
 .advisor-hd{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
 .advisor-title{font-family:'Syne',sans-serif;font-size:14px;font-weight:700;color:var(--text)}
@@ -1123,15 +1094,6 @@ body{font-size:14px;line-height:1.45;transition:background .2s,color .2s}
 .theme-toggle{display:inline-flex;background:var(--s2);border:1px solid var(--border2);border-radius:999px;padding:3px;gap:2px}
 .theme-toggle-opt{border:none;background:transparent;color:var(--muted);font-family:'DM Sans',sans-serif;font-size:12px;font-weight:500;padding:7px 14px;border-radius:999px;cursor:pointer;white-space:nowrap;transition:all .12s}
 .theme-toggle-opt.active{background:var(--acc);color:#fff}
-.theme-opt{position:relative;background:transparent;border:1.5px solid var(--border);border-radius:var(--r2);padding:14px 10px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:9px;font-family:'DM Sans',sans-serif;transition:border-color .15s,background .15s}
-.theme-opt:hover{border-color:var(--border2)}
-.theme-opt.active{border-color:var(--acc);background:var(--acc-dim)}
-.theme-swatch{width:100%;height:54px;border-radius:var(--r);display:flex;align-items:center;justify-content:center}
-.theme-swatch-dark{background:linear-gradient(135deg,#0C0C0F,#1A1A22);border:1px solid #2A2A38}
-.theme-swatch-light{background:linear-gradient(135deg,#FFFFFF,#F1F1F6);border:1px solid #E2E2EC}
-.theme-opt-label{font-size:13px;font-weight:500;color:var(--text)}
-.theme-opt-check{position:absolute;top:8px;right:9px;width:18px;height:18px;border-radius:50%;background:var(--acc);color:#fff;font-size:11px;display:none;align-items:center;justify-content:center}
-.theme-opt.active .theme-opt-check{display:flex}
 
 /* SWITCH (toggle) */
 .switch{position:relative;display:inline-block;width:42px;height:24px;flex-shrink:0}
@@ -1165,7 +1127,6 @@ body{ padding-left:var(--sidebar-w); padding-bottom:24px; transition:padding-lef
 body.sidebar-collapsed{ --sidebar-w:62px; }
 
 .tabs{ display:none !important; }
-.nav-menu-bg{ display:none !important; }
 
 .app-sidebar{
   position:fixed; left:0; top:0; bottom:0; width:var(--sidebar-w);
@@ -5141,7 +5102,8 @@ async function exportData(){
     transactions:allTx, goals, budget:budgetData, vivaBatches,
     catsCustom:CATS_CUSTOM, vivaSubcatsCustom:VIVA_SUBCATS_CUSTOM,
     catRules, recurringExpenses, invAccounts,
-    exportedAt:new Date().toISOString(), version:'13.0'
+    members, accConfig, businessConfig, householdName,
+    exportedAt:new Date().toISOString(), version:'14.0'
   };
   const blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'});
   const a=document.createElement('a');
@@ -5167,11 +5129,21 @@ async function importBackup(e){
     catRules=data.catRules||{};
     recurringExpenses=data.recurringExpenses||[];
     invAccounts=data.invAccounts||[];
+    if(Array.isArray(data.members)) members=data.members;
+    if(data.accConfig) accConfig=data.accConfig;
+    if(data.businessConfig) businessConfig=data.businessConfig;
+    if(typeof data.householdName==='string') householdName=data.householdName;
+    onboardingDone=true;
     await Promise.all([
       saveTransactions(),DB.set('goals-v1',goals),
       DB.set('budget-v2',budgetData),DB.set('viva-batches',vivaBatches),
       DB.set('cats-custom',CATS_CUSTOM),DB.set('viva-subcats-custom',VIVA_SUBCATS_CUSTOM),
+      DB.set('recurring-expenses',recurringExpenses),DB.set('inv-accounts',invAccounts),
+      DB.set('categories-custom',catRules), DB.set('members',members),
+      DB.set('acc-config',accConfig),DB.set('business-config',businessConfig),
+      DB.set('household-name',householdName),DB.set('onboarding-done',true),
     ]);
+    applyHouseholdName();
     renderAll();renderSettings();
     showToast('Backup restaurado','ok');
   }catch{showToast('Arquivo inválido','err');}
@@ -5752,6 +5724,22 @@ function parseNubankConta(text){
   return seen;
 }
 
+// Casa um lançamento importado com uma recorrente cadastrada (por nome/palavra-chave).
+// Mesma heurística do getRecStatus, mas sem exigir categoria (aqui é justamente o que vamos definir).
+function matchRecurringForTx(tx){
+  const txName=(tx.name||'').toLowerCase();
+  if(!txName) return null;
+  const firstWord=txName.split(' ')[0];
+  for(const rec of recurringExpenses){
+    const nameLower=(rec.name||'').toLowerCase();
+    const keywords=(rec.keywords||'').toLowerCase().split(',').map(k=>k.trim()).filter(k=>k.length>=3);
+    const matchName = nameLower && (txName.includes(nameLower) || (firstWord.length>=3 && nameLower.includes(firstWord)));
+    const matchKeyword = keywords.some(kw=>txName.includes(kw));
+    if(matchName||matchKeyword) return rec;
+  }
+  return null;
+}
+
 async function processImportFile(file){
   const text=await file.text();
   const format=detectFormat(text);
@@ -5767,6 +5755,23 @@ async function processImportFile(file){
     const learned=catRules[t.name.toLowerCase()];
     if(learned) return{...t,category:learned,confirmed:true,aiCat:false};
     return t;
+  });
+
+  // Recorrentes (conservador): auto-categoriza e auto-confirma o que o extrato trouxe.
+  // NÃO cria nada — só classifica. Se já existir um lançamento dessa recorrente por perto
+  // (ex.: lançado manualmente / "previstas"), manda pra conciliação como possível duplicata.
+  parsed=parsed.map(t=>{
+    if(t.confirmed) return t; // já resolvido por regra aprendida do usuário
+    const rec=matchRecurringForTx(t);
+    if(!rec) return t;
+    const tTime=new Date((t.date||'1970-01-01')+'T12:00:00Z').getTime();
+    const alreadyPosted=allTx.some(x=>x.recId===rec.id &&
+      Math.abs(new Date((x.date||'1970-01-01')+'T12:00:00Z').getTime()-tTime)<=35*86400000);
+    if(alreadyPosted){
+      // possível duplicata → não confirma; deixa você decidir na conciliação
+      return {...t, category:rec.category, confirmed:false, aiCat:true, maybeDupRec:rec.id};
+    }
+    return {...t, category:rec.category, confirmed:true, aiCat:false, recId:rec.id};
   });
 
   const existingIds=new Set(allTx.map(t=>t.id));
